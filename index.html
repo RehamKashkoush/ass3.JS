@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- boot strap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- main style -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- media -->
+    <link rel="stylesheet" href="css/media.css" />
+
+    <title>Bookmark</title>
+</head>
+
+<body>
+    <section class="p-3">
+        <div class="container mx-auto">
+            <div>
+                <h1 class="text-center">Bookmarker</h1>
+                <p class="my-5"></p>
+                <div class="text text-center fs-4 p-1">
+                    <i class="fa-solid fa-bookmark" style="color: #3ea55c"></i>
+                    <span><span style="color: #3ea55c;">Bookmark your</span> <span style="color:#b2ac4a;">favorite sites</span></h2>
+                    <i class="fa-solid fa-bookmark" style="color: #b2ac4a"></i>
+                </div>
+            </div>
+            <div>
+                <i class="fa-solid fa-book-bookmark" style="color: black;"></i>
+                <span class=" fw-bold">Site Name</span>
+
+
+                <input oninput="validateName()" type="BookmarkerName" class=" form-control custom-hover m-3" id="BookmarkerName" aria-describedby="emailHelp" placeholder="Bookmarker Name">
+
+
+                <i class="fa-solid fa-link" style="color: black;"></i>
+                <span class="fw-bold">Site URL</span>
+                <input oninput="validateURL()" type="WebsiteURL" class="form-control custom-hover m-3" id="WebsiteURL" aria-describedby="emailHelp" placeholder="Website URL">
+
+                <div class="d-flex justify-content-center align-items-center">
+                    <button onclick="addBookmarker()" type="button" class="button rounded-2 py-2 px-5 my-1 text-white">Submit</button>
+                </div>
+                <p class="my-5"></p>
+            </div>
+
+            <table id="table" class="table">
+                <thead class="">
+                    <tr>
+                        <th class="fw-bolder fs-6">Index</th>
+                        <th class="fw-bolder fs-6">Website Name</th>
+                        <th class="fw-bolder fs-6">Visit</th>
+                        <th class="fw-bolder fs-6">Delete</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody"></tbody>
+            </table>
+
+
+
+        </div>
+    </section>
+
+    <!-- sweet alert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- main js -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
